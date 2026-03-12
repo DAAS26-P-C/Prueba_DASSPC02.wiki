@@ -1,5 +1,1 @@
-Welcome to the Prueba_DASSPC02 wiki!
-Melany Loma
-Carmen Minguela
-Judith Vinós
-Rodrigo Ortiz
+Bienvenido a las tareas colaborativas de calidad y medidas del software
