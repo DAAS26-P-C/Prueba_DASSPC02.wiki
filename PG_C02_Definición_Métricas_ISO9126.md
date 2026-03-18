@@ -11,15 +11,15 @@
 
 
 
-| Nombre medida 2      | 						  |
-|----------------------|--------------------------|
-| Propósito            |                          |
-| Método de aplicación |                          |
-| Medición fórmula     |                          |
-| Interpretación       |                          |
-| Tipo escala          |                          |
-| Tipo medida          |                          |
-| Fuente de medición   |                          |
+| Nombre medida 2      | Integración con repositorios						                                         |
+|----------------------|---------------------------------------------------------------------------------------------|
+| Propósito            |¿Permite la herramienta integración con plataformas de control de versiones (GitHub, GitLab)?|
+| Método de aplicación |Revisar la documentación oficial o configuración para comprobar integración con repositorios.|
+| Medición fórmula     |X = Si/No                                                                                    |
+| Interpretación       |Se espera que sea “Si”, porque permite automatizar el análisis del código                    |
+| Tipo escala          |Nominal                                                                                      |
+| Tipo medida          |X = booleano                                                                                 |
+| Fuente de medición   |Documentación oficial de la herramienta                                                      |
 
 
 | Nombre medida 3      | 						  |
