@@ -36,7 +36,7 @@
 
 
 
-|Nombre medida 4||
+|Nombre medida 4|Número de métricas de código |
 |-|-|
 |Propósito||
 |Método de aplicación||
