@@ -3,7 +3,7 @@ En este [vídeo](https://youtu.be/ZDrXkTPZ4-s) te enseña el procedimiento de me
 
 ### Métricas de paquetes
 
-|Nombre apellidos|NA|NCL|NM|TLLOC|
+|Nombre|NA|NCL|NM|TLLOC|
 |-|-|-|-|-|
 |ProjectLibre|||||
 |GanntProject|0-0|1-12|5-74|138-1415|
@@ -14,7 +14,7 @@ En este [vídeo](https://youtu.be/ZDrXkTPZ4-s) te enseña el procedimiento de me
 
 **Chidamber y Kemerer**
 
-|Nombre apellidos|WMC|RFC|CBO|CBOI|LCOM5|DIT|NOC|TLLOC|
+|Nombre|WMC|RFC|CBO|CBOI|LCOM5|DIT|NOC|TLLOC|
 |-|-|-|-|-|-|-|-|-|
 |ProjectLibre|||||||||
 |GanntProject|2-10|2-14|1-6|0-0|1-1|0-1|0-0|9-57|
@@ -25,7 +25,7 @@ En este [vídeo](https://youtu.be/ZDrXkTPZ4-s) te enseña el procedimiento de me
 
 **Lorenz y Kidd** Tamaño por clases
 
-|Nombre apellidos|NA|NM|NPM|NLM|NLPM|NPA|NLA|NLPA|NOS|TLLOC|
+|Nombre|NA|NM|NPM|NLM|NLPM|NPA|NLA|NLPA|NOS|TLLOC|
 |-|-|-|-|-|-|-|-|-|-|-|
 |ProjectLibre|||||||||||
 |GanntProject|0-0|1-17|1-11|1-6|1-4|0-0|0-0|0-0|2-24|9-57|
@@ -36,7 +36,7 @@ En este [vídeo](https://youtu.be/ZDrXkTPZ4-s) te enseña el procedimiento de me
 
 ### Métricas de métodos
 
-|Nombre apellidos|McCC|TLLOC|
+|Nombre|McCC|TLLOC|
 |-|-|-|
 |ProjectLibre|||
 |GanntProject|1-1|3-7|
@@ -47,7 +47,7 @@ En este [vídeo](https://youtu.be/ZDrXkTPZ4-s) te enseña el procedimiento de me
 
 ### Métricas de componentes
 
-|Nombre apellidos|TLLOC|
+|Nombre|TLLOC|
 |-|-|
 |ProjectLibre||
 |GanntProject|58689-58689|
