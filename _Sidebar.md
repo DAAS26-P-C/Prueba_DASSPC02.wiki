@@ -12,7 +12,7 @@
 * [Enunciado](https://github.com/DAAS26-P-C/Prueba_DASSPC02/wiki/PG03_Enunciado)
 * Resultados obtenidos por los estudiantes
     * [Descripción de componentes](https://github.com/DAAS26-P-C/Prueba_DASSPC02/wiki/PG03_Componentes)
-    * [Intervalos de medidas Orientadas a Objetos](https://github.com/clopezno/DAAS_QA_P_2024/wiki/PG03_Intervalos)
+    * [Intervalos de medidas Orientadas a Objetos](https://github.com/DAAS26-P-C/Prueba_DASSPC02/wiki/PG03_Intervalos)
     * [Conclusiones](https://github.com/DAAS26-P-C/Prueba_DASSPC02/wiki/PG_C03_Conclusiones)
 
 ***
